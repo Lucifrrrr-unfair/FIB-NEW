@@ -1,0 +1,30 @@
+# Common
+.DS_Store
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+.pytest_cache/
+.coverage
+coverage.xml
+node_modules/
+npm-debug.log*
+yarn-error.log
+pnpm-lock.yaml.tmp
+.next/
+.turbo/
+coverage/
+*.log
+# Secrets
+.env
+.env.*
+*.env
+FIB/*.db
+FIB/database/
+__pycache__/

@@ -1,0 +1,30 @@
+{
+  "runtime_detection": {
+    "node": false,
+    "python": true,
+    "others": [
+      "",
+      ".11",
+      ".cfg",
+      ".csh",
+      ".db",
+      ".exe",
+      ".fish",
+      ".pem",
+      ".ps1",
+      ".pth",
+      ".tmpl",
+      ".typed",
+      ".xml"
+    ]
+  },
+  "num_files": 781,
+  "top_level_items": [],
+  "env_files_found": [
+    "FIB/.env",
+    "FIB/cogs/.env"
+  ],
+  "env_keys_extracted_count": 13,
+  "secret_findings_count": 0,
+  "secret_findings_sample": []
+}
